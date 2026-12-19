@@ -29,9 +29,8 @@
         <span class="tech-tag">REST</span>
         <span class="tech-tag">MySQL</span>
         <span class="tech-tag">BigQuery</span>
+        <span class="tech-tag">GitHub CI</span>
         <span class="tech-tag">Kubernetes</span>
-        <span class="tech-tag">GCP</span>
         <span class="tech-tag">Datadog</span>
-        <span class="tech-tag">GitHub Actions</span>
     </div>
 </div>

@@ -129,6 +129,7 @@
         border-left: 3px solid #3498db !important;
         -webkit-print-color-adjust: exact;
         color-adjust: exact;
+        line-height: 1.4 !important;
     }
 
     .summary-item>:first-child,
@@ -169,7 +170,7 @@
     }
 
     .company {
-        font-size: 13px !important;
+        font-size: 12px !important;
     }
 
     .job-location {

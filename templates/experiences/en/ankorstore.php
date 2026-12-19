@@ -31,6 +31,5 @@
         <span class="tech-tag">Elasticsearch</span>
         <span class="tech-tag">RabbitMQ</span>
         <span class="tech-tag">Grafana</span>
-        <span class="tech-tag">GCP</span>
     </div>
 </div>

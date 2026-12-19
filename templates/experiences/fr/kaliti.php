@@ -13,7 +13,7 @@
     <ul class="achievements">
         <li><strong>Encadrement technique :</strong> Equipe internationale de 9 membres</li>
         <li><strong>Architecture & DevOps :</strong> SSO et API REST, administration AWS</li>
-        <li><strong>Développement Fullstack :</strong> Optimisation performances (cache, SQL)</li>
+        <li><strong>Développement Fullstack :</strong> Optimisation des performances (cache, SQL)</li>
         <li><strong>Leadership 360° :</strong> Intégration de données, support client et recrutement</li>
     </ul>
     <div class="tech-stack">
