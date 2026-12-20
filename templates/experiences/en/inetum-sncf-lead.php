@@ -16,7 +16,7 @@
         <li><strong>Mentoring:</strong> Unit testing made systematic, design and reliability work delegated to developers, ownership from requirements to production, knowledge-transfer-oriented documentation, critical use of AI</li>
         <li><strong>Security:</strong> Zero-incident upgrade of an outdated, vulnerable platform; service restored within 24 hours during a global vulnerability</li>
         <li><strong>Delivery:</strong> Monthly trunk-based releases with controlled scope: smaller MRs, rigorous cross-testing, isolated hotfixes</li>
-        <li><strong>Cost Efficiency:</strong> 2× faster CI, 11 of 38 plugins removed, storage and hosting savings quantified</li>
+        <li><strong>Cost Efficiency:</strong> CI duration halved, 11 of 38 plugins removed, storage and hosting savings quantified</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">Leadership</span>

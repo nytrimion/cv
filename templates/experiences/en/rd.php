@@ -10,9 +10,9 @@
         Stack expansion and AI integration in backend projects. Public repositories including unit tests and quality tooling.
     </div>
     <ul class="achievements">
-        <li><strong>Python Backend Test</strong>: FastAPI, raw SQL, Docker, GitHub Actions CI, documentation, ADRs, structured AI assistance (GitHub: <a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>
-        <li><strong>Python / React Self-Training</strong>: Structured lessons, recent versions, exercises and tests, AI tutor (GitHub: <a href="https://github.com/nytrimion/python-training" target="_blank" style="color: #3498db; text-decoration: none;">python-training</a>, <a href="https://github.com/nytrimion/react-training" target="_blank" style="color: #3498db; text-decoration: none;">react-training</a>)</li>
-        <li><strong>Voice interpretation mobile POC</strong>: React Native/Expo, LLM benchmarking, Docker with CI quality validation (GitHub: <a href="https://github.com/nytrimion/device-steward" target="_blank" style="color: #3498db; text-decoration: none;">device-steward</a>)</li>
+        <li><strong>Python Backend Test</strong>: FastAPI, raw SQL, Docker, GitHub Actions CI, documentation, ADRs, structured AI assistance (<a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>
+        <li><strong>Python / React Self-Training</strong>: Structured lessons, recent versions, exercises and tests, AI tutor (<a href="https://github.com/nytrimion/python-training" target="_blank" style="color: #3498db; text-decoration: none;">python-training</a>, <a href="https://github.com/nytrimion/react-training" target="_blank" style="color: #3498db; text-decoration: none;">react-training</a>)</li>
+        <li><strong>Voice interpretation mobile POC</strong>: React Native/Expo, LLM benchmarking, Docker with CI quality validation (<a href="https://github.com/nytrimion/device-steward" target="_blank" style="color: #3498db; text-decoration: none;">device-steward</a>)</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">Python</span>

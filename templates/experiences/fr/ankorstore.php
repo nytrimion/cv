@@ -8,11 +8,11 @@
         <div class="job-period">04/2022 - 09/2024</div>
     </div>
     <div class="job-description">
-        Marketplace européenne mettant en relation plus de 30 000 marques et commerces de détail indépendants. Contribution à plusieurs équipes d'ingénieurs anglophones (+50).
+        Marketplace européenne mettant en relation plus de 30 000 marques et commerces de détail indépendants. Contribution à plusieurs équipes d'ingénieurs anglophones (50+).
     </div>
     <ul class="achievements">
-        <li><strong>Squad Monetization :</strong> Microservice Go d'indexation publicitaire pour le catalogue produits. Facturation des clics : 70+ k€ en 6 mois</li>
-        <li><strong>Squad Catalog :</strong> Framework d'intégration asynchrone multi-sources (Google Sheets, CSV, Excel, Shopify) → 80 assistants réaffectés</li>
+        <li><strong>Squad Monetization :</strong> Microservice Go d'indexation publicitaire du catalogue produits. CA généré : 70+ k€ en 6 mois</li>
+        <li><strong>Squad Catalog :</strong> Intégrateur de produits multi-sources (Google Sheets, CSV, Excel, Shopify) → activité de 80 assistants automatisée</li>
         <li><strong>Coordination technique :</strong> 3 équipes via scalabilité modulaire de l'intégrateur multi-sources</li>
     </ul>
     <div class="tech-stack">
