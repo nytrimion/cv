@@ -14,7 +14,7 @@
         <li><strong>Video Editing APIs:</strong> Design, monitoring and optimizations: refactoring, performance, scaling</li>
         <li><strong>Quality Management:</strong> Compliance and ROI of backend deliverables</li>
         <li><strong>Team Leadership:</strong> Prioritization, planning and mentoring</li>
-        <li><strong>Developer Experience:</strong> GitHub continuous integration optimization</li>
+        <li><strong>Developer Experience:</strong> CI duration halved (4 → 2 min)</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">AI Dev</span>

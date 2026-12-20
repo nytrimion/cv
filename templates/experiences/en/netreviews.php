@@ -8,12 +8,12 @@
         <div class="job-period">03/2021 - 01/2022</div>
     </div>
     <div class="job-description">
-        Refactoring monolithic platform towards modern microservices architecture with international English-speaking team.
+        Refactoring of a monolithic platform into a microservices architecture.
     </div>
     <ul class="achievements">
-        <li><strong>Leadership:</strong> International backend team mentoring (8+ engineers)</li>
-        <li><strong>Architecture:</strong> Zendesk SSO, attestation and reviews listing refactoring</li>
-        <li><strong>Performance:</strong> API optimizations → 3x gains</li>
+        <li><strong>Mentoring:</strong> International English-speaking team of 8+ engineers</li>
+        <li><strong>Architecture:</strong> Zendesk SSO, certificates and reviews listing refactoring</li>
+        <li><strong>Performance:</strong> API response times halved</li>
         <li><strong>Recruitment:</strong> Evaluation of senior technical profiles</li>
     </ul>
     <div class="tech-stack">

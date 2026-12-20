@@ -16,7 +16,7 @@
         <li><strong>Mentorat :</strong> Tests unitaires systématisés, conception et fiabilisation confiées aux développeurs, responsabilisés depuis le besoin jusqu'à la production, documentation orientée transmission, regard critique sur l'usage de l'IA</li>
         <li><strong>Sécurité :</strong> Mise à niveau sans incident d'un socle obsolète et vulnérable, service rétabli en 24 h lors d'une faille mondiale</li>
         <li><strong>Delivery :</strong> Release mensuelle trunk-based au périmètre maîtrisé : taille réduite des MR, recette croisée rigoureuse, hotfix isolés</li>
-        <li><strong>Rentabilité :</strong> CI 2× plus rapide, 11 plugins sur 38 supprimés, économies de stockage et d'hébergement chiffrées</li>
+        <li><strong>Rentabilité :</strong> Durée de CI divisée par 2, 11 plugins sur 38 supprimés, économies de stockage et d'hébergement chiffrées</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">Leadership</span>

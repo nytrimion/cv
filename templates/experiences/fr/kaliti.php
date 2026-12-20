@@ -11,10 +11,10 @@
         Service dédié au secteur du bâtiment (Nexity, Bouygues, Vinci) : gestion de réserves et suivi sur plans.
     </div>
     <ul class="achievements">
-        <li><strong>Encadrement technique :</strong> Equipe internationale de 9 membres</li>
+        <li><strong>Encadrement technique :</strong> Équipe internationale de 9 membres</li>
         <li><strong>Architecture & DevOps :</strong> SSO et API REST, administration AWS</li>
-        <li><strong>Développement Fullstack :</strong> Optimisation des performances (cache, SQL)</li>
-        <li><strong>Leadership 360° :</strong> Intégration de données, support client et recrutement</li>
+        <li><strong>Optimisations :</strong> Temps de réponse divisés par 3 (cache, SQL)</li>
+        <li><strong>Leadership :</strong> Intégration de données, support client et recrutement</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">PHP 7.3</span>

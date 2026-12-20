@@ -14,7 +14,7 @@
         <li><strong>API d'édition vidéo :</strong> Conception, monitoring et optimisations : refactoring, performance, scaling</li>
         <li><strong>Pilotage qualité :</strong> Conformité et ROI des livrables backend</li>
         <li><strong>Encadrement Équipe :</strong> Priorisation, planification et mentorat</li>
-        <li><strong>Expérience Développeur :</strong> Optimisation d'intégration continue GitHub</li>
+        <li><strong>Expérience Développeur :</strong> Durée de CI divisée par 2 (4 → 2 min)</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">AI Dev</span>

@@ -10,9 +10,9 @@
         Extension de stack et intégration IA dans des projets backend. Repositories publics incluant tests unitaires et outillage qualité.
     </div>
     <ul class="achievements">
-        <li><strong>Test Backend Python</strong> : FastAPI, SQL brut, Docker, CI GitHub Actions, Documentations, ADRs, assistance IA structurée (GitHub : <a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>
-        <li><strong>Autoformations Python / React</strong> : Cours structurés, versions récentes, exercices et tests, tuteur IA (GitHub : <a href="https://github.com/nytrimion/python-training" target="_blank" style="color: #3498db; text-decoration: none;">python-training</a>, <a href="https://github.com/nytrimion/react-training" target="_blank" style="color: #3498db; text-decoration: none;">react-training</a>)</li>
-        <li><strong>POC interprétation vocale mobile</strong> : React Native/Expo, benchmark de LLMs, Docker avec validation qualité en CI (GitHub : <a href="https://github.com/nytrimion/device-steward" target="_blank" style="color: #3498db; text-decoration: none;">device-steward</a>)</li>
+        <li><strong>Test Backend Python</strong> : FastAPI, SQL brut, Docker, CI GitHub Actions, Documentations, ADRs, assistance IA structurée (<a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>
+        <li><strong>Autoformations Python / React</strong> : Cours structurés, versions récentes, exercices et tests, tuteur IA (<a href="https://github.com/nytrimion/python-training" target="_blank" style="color: #3498db; text-decoration: none;">python-training</a>, <a href="https://github.com/nytrimion/react-training" target="_blank" style="color: #3498db; text-decoration: none;">react-training</a>)</li>
+        <li><strong>POC interprétation vocale mobile</strong> : React Native/Expo, benchmark de LLMs, Docker avec validation qualité en CI (<a href="https://github.com/nytrimion/device-steward" target="_blank" style="color: #3498db; text-decoration: none;">device-steward</a>)</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">Python</span>

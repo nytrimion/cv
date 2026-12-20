@@ -8,12 +8,12 @@
         <div class="job-period">04/2016 - 11/2018</div>
     </div>
     <div class="job-description">
-        Complete information system refactoring separating the Frontend site from the Back Office ERM: <a href="https://www.mychezmoi.com" target="_blank" style="color: #3498db; text-decoration: none;">https://www.mychezmoi.com</a>
+        Complete information system overhaul separating the public website from the real estate back office with built-in CRM: <a href="https://mychezmoi.com" target="_blank" style="color: #3498db; text-decoration: none;">mychezmoi.com</a>
     </div>
     <ul class="achievements">
-        <li><strong>R&D Innovation:</strong> API-first architecture accelerated by REST adaptation of Doctrine ORM</li>
-        <li><strong>Fullstack Development:</strong> Optimized volume for 1000+ real estate listings</li>
-        <li><strong>Team Lead:</strong> PO collaboration, technical management of 2 developers</li>
+        <li><strong>Leadership:</strong> PO collaboration, leading 2 developers</li>
+        <li><strong>Innovation:</strong> API-first architecture accelerated by REST adaptation of Doctrine ORM</li>
+        <li><strong>Performance:</strong> Memory-stable infinite scroll on mobile, map loading of 1000+ listings sped up via domain sharding</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">PHP 5.6</span>
