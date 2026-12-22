@@ -68,15 +68,13 @@
             <div class="summary-item">
                 <div class="summary-description">
                     <p>
-                        My 20+ years of experience in architecture and leading international teams
-                        have convinced me that Tech is only a means to serve business goals.
+                        Tech Lead with 20+ years of experience in architecture and leading international teams.
+                        I make critical platforms reliable while upskilling my teams.
                     </p>
                     <p>
-                        My approach:
-                        analyze business needs,
-                        deliver value in production,
-                        structure code for maintainability,
-                        and integrate AI methodology that improves quality and productivity.
+                        Tech serves the product and the business first.
+                        My lever: empowering the team from requirements to production, managing crises, making good use of AI.
+                        Accountable for technical priorities, architecture and quality.
                     </p>
                 </div>
             </div>
@@ -85,7 +83,7 @@
 
         <section class="experience-section">
 
-            <?php $this->render("experiences/{$lang}/inetum-sncf-lead") ?>
+            <?php $this->render("experiences/{$lang}/inetum-sncf") ?>
 
             <?php $this->render("experiences/{$lang}/rd") ?>
 
