@@ -42,7 +42,7 @@
             </div>
 
             <div class="skill-category">
-                <h4>Ingénierie Augmentée par IA ⚡</h4>
+                <h4>Ingénierie Augmentée par IA</h4>
                 <?php $this->render('skills/artificial-intelligence') ?>
             </div>
         </div>
