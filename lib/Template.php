@@ -4,30 +4,59 @@ declare(strict_types=1);
 
 namespace lib;
 
-final readonly class Template
+final class Template
 {
-    private string $basePath;
+    /**
+     * @var list<string>
+     */
+    private array $roots = [];
 
-    public function __construct(
-        private string $position,
-        private array $vars = [],
-    ) {
-        $this->basePath = dirname(__DIR__).'/templates';
+    /**
+     * @var array<string, mixed>
+     */
+    private array $placeholders = [];
+
+    public function __construct(string $path)
+    {
+        $this->includeRoot($path);
     }
 
-    public function render(string $path): void
+    public function includeRoot(string $path, bool $first = true): self
     {
-        $vars = $this->vars;
-        extract($vars, EXTR_SKIP);
+        $sanitized = rtrim($path, '/');
 
-        require $this->resolvePath($path);
+        if (!is_dir($sanitized)) {
+            throw new \RuntimeException("Templates path is not a directory: {$path}");
+        }
+
+        $this->roots = $first
+            ? [$sanitized, ...$this->roots]
+            : [...$this->roots, $sanitized];
+
+        return $this;
     }
 
-    private function resolvePath(string $path): string
+    public function render(string $template, array $placeholders = []): void
     {
-        $positioned = "{$this->basePath}/positions/{$this->position}/{$path}.php";
-        $fallback = "{$this->basePath}/{$path}.php";
+        $previousPlaceholders = $this->placeholders;
+        $this->placeholders += $placeholders;
+        extract($this->placeholders);
 
-        return is_file($positioned) ? $positioned : $fallback;
+        require $this->resolveTemplatePath($template);
+
+        $this->placeholders = $previousPlaceholders;
+    }
+
+    private function resolveTemplatePath(string $template): string
+    {
+        foreach ($this->roots as $root) {
+            $path = "{$root}/{$template}.php";
+
+            if (is_file($path)) {
+                return $path;
+            }
+        }
+
+        throw new \RuntimeException("Template \"{$template}\" not found.");
     }
 }
