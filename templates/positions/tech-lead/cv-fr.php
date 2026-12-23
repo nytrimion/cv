@@ -42,7 +42,7 @@
             </div>
 
             <div class="skill-category">
-                <h4>Ingénierie Augmentée par IA ⚡</h4>
+                <h4>Ingénierie Augmentée par IA</h4>
                 <?php $this->render('skills/artificial-intelligence') ?>
             </div>
         </div>
@@ -68,15 +68,13 @@
             <div class="summary-item">
                 <div class="summary-description">
                     <p>
-                        Mon expérience de plus de 20 ans en architecture et encadrement d'équipes
-                        internationales m'a convaincu que la Tech n'est qu'un moyen au service du business.
+                        Tech Lead avec plus de 20 ans d'expérience en architecture et encadrement d'équipes internationales.
+                        Je fiabilise des plateformes critiques, tout en faisant monter mes équipes en compétences.
                     </p>
                     <p>
-                        Mon approche :
-                        analyser le besoin métier,
-                        livrer de la valeur en production,
-                        structurer le code pour sa maintenabilité,
-                        et intégrer une méthodologie IA qui améliore qualité et productivité.
+                        La Tech sert d'abord le produit et le business.
+                        Mon levier : responsabiliser l'équipe du besoin à la production, piloter les crises, faire bon usage de l'IA.
+                        Garant des priorités techniques, de l'architecture et de la qualité.
                     </p>
                 </div>
             </div>
@@ -84,6 +82,8 @@
         </section>
 
         <section class="experience-section">
+
+            <?php $this->render("experiences/{$lang}/inetum-sncf") ?>
 
             <?php $this->render("experiences/{$lang}/rd") ?>
 

@@ -40,6 +40,11 @@
                 <h4>Principes & Méthodes</h4>
                 <?php $this->render('skills/principles') ?>
             </div>
+
+            <div class="skill-category">
+                <h4>Ingénierie Augmentée par IA</h4>
+                <?php $this->render('skills/artificial-intelligence') ?>
+            </div>
         </div>
 
         <div class="education-section">
@@ -76,6 +81,8 @@
         </section>
 
         <section class="experience-section">
+
+            <?php $this->render("experiences/{$lang}/inetum-sncf") ?>
 
             <?php $this->render("experiences/{$lang}/rd") ?>
 

@@ -8,11 +8,11 @@
         <div class="job-period">04/2022 - 09/2024</div>
     </div>
     <div class="job-description">
-        European marketplace connecting 30,000+ brands and independent retailers. Contribution to several English-speaking engineering teams (+50).
+        European marketplace connecting 30,000+ brands and independent retailers. Contribution to several English-speaking engineering teams (50+).
     </div>
     <ul class="achievements">
-        <li><strong>Monetization Squad:</strong> Go microservice for ads indexing in product catalog. Click billing: €70k+ in 6 months</li>
-        <li><strong>Catalog Squad:</strong> Asynchronous & multi-source integrator framework (Google Sheets, CSV, Excel, Shopify) → 80 client assistants reassigned</li>
+        <li><strong>Monetization Squad:</strong> Go microservice for ad indexing in the product catalog. Revenue generated: €70k+ in 6 months</li>
+        <li><strong>Catalog Squad:</strong> Multi-source product integrator (Google Sheets, CSV, Excel, Shopify) → workload of 80 assistants automated</li>
         <li><strong>Technical Coordination:</strong> 3 teams via modular scalability of the multi-source product integrator</li>
     </ul>
     <div class="tech-stack">
@@ -31,6 +31,5 @@
         <span class="tech-tag">Elasticsearch</span>
         <span class="tech-tag">RabbitMQ</span>
         <span class="tech-tag">Grafana</span>
-        <span class="tech-tag">GCP</span>
     </div>
 </div>

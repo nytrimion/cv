@@ -87,6 +87,8 @@
 
         <section class="experience-section">
 
+            <?php $this->render("experiences/{$lang}/inetum-sncf") ?>
+
             <?php $this->render("experiences/{$lang}/rd") ?>
 
             <?php $this->render("experiences/{$lang}/playplay") ?>

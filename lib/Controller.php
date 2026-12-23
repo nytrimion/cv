@@ -4,52 +4,58 @@ declare(strict_types=1);
 
 namespace lib;
 
-final class Controller
+final readonly class Controller
 {
-    private array $languages = [
-        'en' => 'English',
-        'fr' => 'French',
-    ];
+    private const string DEFAULT_LANGUAGE = 'fr';
 
-    private array $positions;
+    private string $templatesPath;
+    private Template $template;
+    private Configuration $config;
 
     public function __construct()
     {
-        $this->positions = require dirname(__DIR__).'/config/positions.php';
+        $rootPath = dirname(__DIR__);
+        $this->templatesPath = "{$rootPath}/templates";
+        $this->template = new Template($this->templatesPath);
+        $this->config = new Configuration("{$rootPath}/config");
     }
 
     public function handle(): void
     {
         if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-            $positions = $this->positions;
-            require 'templates/form.php';
+            $this->template->render("form", [
+                'languages' => $this->config->languages,
+                'positions' => $this->config->positions,
+                'titles' => $this->config->titles,
+            ]);
 
             return;
         }
 
-        $lang = $this->sanitizeInput('lang', 'fr');
+        $lang = $this->sanitizeInput('lang', self::DEFAULT_LANGUAGE);
         $position = $this->sanitizeInput('position');
         $title = $this->sanitizeInput('title');
         $customTitle = $this->sanitizeInput('custom-title');
 
-        if (!in_array($lang, array_keys($this->languages))) {
-            $lang = 'fr';
+        if (!in_array($lang, array_keys($this->config->languages))) {
+            $lang = self::DEFAULT_LANGUAGE;
         }
 
-        if (!array_key_exists($position, $this->positions)) {
-            $position = array_key_first($this->positions);
+        if (!array_key_exists($position, $this->config->positions)) {
+            $position = array_key_first($this->config->positions);
         }
 
         if (!empty($customTitle)) {
             $title = $customTitle;
         }
 
-        $template = new Template($position, [
-            'lang' => $lang,
-            'title' => $title,
-            'contact' => new Contact($lang),
-        ]);
-        $template->render("cv-$lang");
+        $this->template
+            ->includeRoot("{$this->templatesPath}/positions/{$position}")
+            ->render("cv-{$lang}", [
+                'lang' => $lang,
+                'title' => $title,
+                'contact' => new Contact($lang, $this->config->contact),
+            ]);
     }
 
     private function sanitizeInput(string $name, string $default = ''): string

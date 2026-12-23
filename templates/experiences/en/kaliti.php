@@ -11,10 +11,10 @@
         Service dedicated to the construction sector (Nexity, Bouygues, Vinci): defect management and tracking on plans.
     </div>
     <ul class="achievements">
-        <li><strong>Technical Leadership:</strong> International team of 9 members</li>
+        <li><strong>Technical Management:</strong> International team of 9 members</li>
         <li><strong>Architecture & DevOps:</strong> SSO and REST API, AWS administration</li>
-        <li><strong>Fullstack Development:</strong> Performance optimization (cache, SQL)</li>
-        <li><strong>360° Leadership:</strong> Data integration, client support and recruitment</li>
+        <li><strong>Optimizations:</strong> Response times cut threefold (cache, SQL)</li>
+        <li><strong>Leadership:</strong> Data integration, client support and recruitment</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">PHP 7.3</span>

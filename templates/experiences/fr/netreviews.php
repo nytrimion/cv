@@ -8,13 +8,13 @@
         <div class="job-period">03/2021 - 01/2022</div>
     </div>
     <div class="job-description">
-        Refonte de plateforme monolithique vers architecture microservices moderne avec équipe internationale anglophone.
+        Refonte d'une plateforme monolithique en architecture microservices.
     </div>
     <ul class="achievements">
-        <li><strong>Leadership :</strong> Mentorat équipe internationale backend (8+ ingénieurs)</li>
+        <li><strong>Mentorat :</strong> Équipe internationale anglophone de 8+ ingénieurs</li>
         <li><strong>Architecture :</strong> SSO Zendesk, refonte des attestations et liste des avis</li>
-        <li><strong>Performances :</strong> Optimisations API → gains x3</li>
-        <li><strong>Recrutement :</strong> Evaluation des profils techniques senior</li>
+        <li><strong>Performance :</strong> Temps de réponse API divisés par 2</li>
+        <li><strong>Recrutement :</strong> Évaluation des profils techniques senior</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">PHP 7.4</span>
