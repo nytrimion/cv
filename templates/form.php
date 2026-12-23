@@ -47,21 +47,17 @@
         <div class="row">
             <label for="lang">Language:</label>
             <select id="lang" name="lang">
-                <option value="fr">French</option>
-                <option value="en">English</option>
+                <?php foreach ($languages as $code => $language): ?>
+                    <option value="<?= $code ?>"><?= $language ?></option>
+                <?php endforeach ?>
             </select>
         </div>
         <div class="row">
             <label for="title">Job Title:</label>
             <select id="title" name="title">
-                <option>Senior/Lead Developer</option>
-                <option>Lead Developer</option>
-                <option>Senior Backend Developer</option>
-                <option>Senior Backend Engineer</option>
-                <option>Senior Fullstack Developer</option>
-                <option>Senior Fullstack Engineer</option>
-                <option>Staff Engineer</option>
-                <option>Tech Lead</option>
+                <?php foreach ($titles as $title): ?>
+                    <option><?= $title ?></option>
+                <?php endforeach ?>
             </select>
             <input type="text" id="custom-title" name="custom-title" placeholder="Custom job title" />
         </div>

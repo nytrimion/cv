@@ -1,3 +1,10 @@
+<?php
+use lib\Contact;
+
+/**
+ * @var Contact $contact
+ */
+?>
 <div class="contact-info">
     <div class="contact-item">
         <span class="contact-icon">📧</span>
@@ -17,6 +24,6 @@
     </div>
     <div class="contact-item">
         <span class="contact-icon">🔗</span>
-        <a href=<?= $contact->github['url'] ?>" target="_blank" class="contact-link"><?= $contact->github['display'] ?></a>
+        <a href="<?= $contact->github_url ?>" target="_blank" class="contact-link"><?= $contact->github_display ?></a>
     </div>
 </div>
