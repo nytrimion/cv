@@ -2,26 +2,26 @@
 
 declare(strict_types=1);
 
-namespace lib;
+namespace Core;
 
 final class Template
 {
     /**
      * @var list<string>
      */
-    private array $roots = [];
+    public private(set) array $roots = [];
 
     /**
      * @var array<string, mixed>
      */
-    private array $placeholders = [];
+    public private(set) array $placeholders = [];
 
-    public function __construct(string $path)
+    public function __construct(public readonly string $path)
     {
-        $this->includeRoot($path);
+        $this->includePath($path);
     }
 
-    public function includeRoot(string $path, bool $first = true): self
+    public function includePath(string $path, bool $first = false): self
     {
         $sanitized = rtrim($path, '/');
 
