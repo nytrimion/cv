@@ -20,7 +20,7 @@
     width: 156px;
     height: 156px;
     border-radius: 50%;
-    background-image: url("/assets/face.jpg");
+    background-image: url("face.jpg");
     background-size: 125%;
     background-position: center 40%;
     background-repeat: no-repeat;

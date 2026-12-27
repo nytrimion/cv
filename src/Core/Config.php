@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace lib;
+namespace Core;
 
-final class Configuration
+final class Config
 {
     private string $path;
 
