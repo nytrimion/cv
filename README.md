@@ -1,1 +1,119 @@
-Just a quick and dirty resume generator :)
+# CV Generator
+
+A small PHP application that renders a resume as HTML, in several languages and for several target positions.
+The PDF is produced with the browser's "Print to PDF" (A4, 2 pages maximum).
+
+## Usage
+
+```bash
+bin/server.sh   # php -S localhost:8000 -t public
+```
+
+Open `http://localhost:8000`, pick a position, a language and a job title, submit, then print to PDF.
+
+## Directory structure
+
+```
+/
+├── .claude/                   Claude Code skills and agents (local settings are not versioned)
+│   ├── agents/
+│   └── skills/
+├── bin/
+│   └── server.sh              Starts the built-in PHP server
+├── config/                    Data files, each returning a PHP array
+│   ├── contact.php            Contact info, some entries translated per language
+│   ├── languages.php          Available languages
+│   ├── positions.php          Available positions
+│   └── titles.php             Job titles offered by the form
+├── public/                    Web root
+│   ├── assets/                CSS and photo
+│   └── index.php              Front controller
+├── src/
+│   ├── Autoloader.php
+│   └── Core/                  Mini framework
+│       ├── Application.php
+│       ├── Config.php
+│       ├── Contact.php
+│       ├── Controller.php
+│       ├── Selection.php
+│       └── Template.php
+└── templates/                 All CV content, rendered as PHP templates
+    ├── contact.php
+    ├── form.php
+    ├── profile.php
+    ├── experiences/           One file per job experience, translated per language
+    │   ├── en/
+    │   └── fr/
+    ├── skills/                Skill tag lists shared by all positions
+    └── positions/
+        └── {position}/        Entry templates (cv-{lang}.php) and position-specific overrides
+```
+
+## Mini framework
+
+Request lifecycle: `public/index.php` → `Core\Application` → `Core\Controller` → `Core\Template`.
+
+- **`Application`** wires the dependencies:
+  - `Config`
+  - `Template`
+  - Languages `Selection`
+  - Positions `Selection`
+  - `Contact`
+  - `Controller`
+- **`Config`** lazily loads `config/{name}.php` when `$config->{name}` is accessed.
+- **`Selection`** holds a list of allowed entries and the selected key.
+  Assigning an unknown key is ignored, so the previous selection (or default) is kept.
+- **`Contact`** exposes `config/contact.php` entries.
+  A translated entry returns the value of the selected language, a plain entry is returned as is.
+- **`Controller`** renders `form` on GET. On POST :
+  1. reads the submitted fields (see [Generation API](#generation-api))
+  2. adds `templates/positions/{position}` as the first template root
+  3. renders `cv-{lang}` template with the `$lang`, `$title` and `$contact` placeholders
+- **`Template`** resolves a template name against its roots, in order, and requires the first matching file.
+  Templates render nested templates with `$this->render('name')`, and placeholders propagate to nested templates.
+
+## Translation mechanisms
+
+| Mechanism | Location | Rule |
+|---|---|---|
+| Translated config entries | `config/contact.php` | An entry is an array keyed by language code (`'fr' => …, 'en' => …`). Every language must be filled in. |
+| Per-language templates | `templates/experiences/{lang}/*.php` | Same file name in each language folder, same structure. |
+| Per-language entry templates | `templates/positions/*/cv-{lang}.php` | One entry template per language and position, same structure. |
+| Shared content | `templates/profile.php`, `templates/contact.php`, `templates/skills/*.php`, `config/{languages,positions,titles}.php` | Not translated. Text is kept in English (tags, labels). |
+
+Entry templates render experiences with `$this->render("experiences/{$lang}/name")`, so a language-specific experience is picked automatically.
+
+## Override mechanism
+
+The template roots are, in order:
+1. `templates/positions/{position}/`
+2. `templates/`
+
+Any template (`profile`, `contact`, `skills/*`, `experiences/{lang}/*`) can therefore be overridden for one position by creating the same relative path under its folder.
+An override may diverge from the shared template on purpose.
+
+Existing overrides:
+- `positions/senior-php/profile.php`
+- `positions/senior-php/skills/backend.php`, `positions/senior-php/skills/frontend.php`
+- `positions/senior-python/skills/devops.php`, `positions/senior-python/skills/frontend.php`
+
+## Generation API
+
+The form submission doubles as an API to render a complete CV, for scripts and AI agents.
+
+- `GET /` returns the HTML form.
+- `POST /` with `application/x-www-form-urlencoded` returns the full CV as HTML.
+
+| Parameter | Values | Required |
+|---|---|---|
+| `position` | A key of `config/positions.php` (`senior-php`, `senior-python`, `tech-lead`) | Yes, an unknown value raises a "template not found" error |
+| `lang` | A key of `config/languages.php` (`fr`, `en`) | No, defaults to `fr`, an unknown value is ignored |
+| `title` | Job title shown in the header, the form offers `config/titles.php` values | No |
+| `custom-title` | Free text, takes precedence over `title` | No |
+
+Inputs are trimmed, stripped of tags and HTML-escaped.
+
+```bash
+curl -s -X POST http://localhost:8000 \
+  -d position=tech-lead -d lang=en -d title="Tech Lead"
+```
