@@ -44,6 +44,7 @@ Open `http://localhost:8000`, pick a position, a language and a job title, submi
     ├── experiences/           One file per job experience, translated per language
     │   ├── en/
     │   └── fr/
+    ├── icons/                 Inline SVG icons (Lucide, Simple Icons), colored with currentColor
     ├── skills/                Skill tag lists shared by all positions
     └── positions/
         └── {position}/        Entry templates (cv-{lang}.php) and position-specific overrides
