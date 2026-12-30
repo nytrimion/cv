@@ -15,7 +15,7 @@
         <li><strong>Sécurité :</strong> Mise à niveau sans incident d'un socle obsolète et vulnérable, surface d'attaque réduite de 11 plugins sur 38, service rétabli en 24 h lors d'une faille mondiale</li>
         <li><strong>Delivery :</strong> Release mensuelle trunk-based au périmètre maîtrisé : taille réduite des MR, recette croisée rigoureuse, hotfix isolés</li>
         <li><strong>Mentorat :</strong> Tests unitaires systématisés, conception et fiabilisation confiées aux développeurs, responsabilisés du besoin à la production, documentation orientée transmission, bon usage de l'IA</li>
-        <li><strong>Rentabilité :</strong> Durée de CI divisée par 2, stockage GitLab divisé par 4, études d'hébergement et de sites statiques à moindre coût</li>
+        <li><strong>Rentabilité :</strong> Durée de CI réduite de 50 %, stockage GitLab divisé par 4, études d'hébergement et de sites statiques à moindre coût</li>
         <li><strong>Pilotage :</strong> Rituels relancés, gestion de crise, priorisation avec le PO, revues de code pédagogiques</li>
     </ul>
     <div class="tech-stack">

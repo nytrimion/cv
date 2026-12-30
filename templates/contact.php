@@ -1,5 +1,5 @@
 <?php
-use lib\Contact;
+use Core\Contact;
 
 /**
  * @var Contact $contact
@@ -21,6 +21,10 @@ use lib\Contact;
     <div class="contact-item">
         <span class="contact-icon">🌍</span>
         <span><?= $contact->language ?></span>
+    </div>
+    <div class="contact-item">
+        <span class="contact-icon">💼</span>
+        <a href="<?= $contact->linkedin_url ?>" target="_blank" class="contact-link"><?= $contact->linkedin_display ?></a>
     </div>
     <div class="contact-item">
         <span class="contact-icon">🔗</span>

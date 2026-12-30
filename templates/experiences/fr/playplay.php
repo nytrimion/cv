@@ -13,8 +13,8 @@
     <ul class="achievements">
         <li><strong>API d'édition vidéo :</strong> Conception, monitoring et optimisations : refactoring, performance, scaling</li>
         <li><strong>Pilotage qualité :</strong> Conformité et ROI des livrables backend</li>
-        <li><strong>Encadrement Équipe :</strong> Priorisation, planification et mentorat</li>
-        <li><strong>Expérience Développeur :</strong> Durée de CI divisée par 2 (4 → 2 min)</li>
+        <li><strong>Encadrement d'équipe :</strong> Priorisation, planification et mentorat</li>
+        <li><strong>Expérience développeur :</strong> Durée de CI divisée par 2 (4 → 2 min)</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">AI Dev</span>
@@ -29,7 +29,7 @@
         <span class="tech-tag">REST</span>
         <span class="tech-tag">MySQL</span>
         <span class="tech-tag">BigQuery</span>
-        <span class="tech-tag">GitHub CI</span>
+        <span class="tech-tag">GitHub Actions</span>
         <span class="tech-tag">Kubernetes</span>
         <span class="tech-tag">Datadog</span>
     </div>

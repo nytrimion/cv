@@ -21,7 +21,7 @@
         <span class="tech-tag">Symfony 4</span>
         <span class="tech-tag">Yii 2</span>
         <span class="tech-tag">REST</span>
-        <span class="tech-tag">NodeJS</span>
+        <span class="tech-tag">Node.js</span>
         <span class="tech-tag">JavaScript</span>
         <span class="tech-tag">TypeScript</span>
         <span class="tech-tag">jQuery</span>

@@ -95,7 +95,7 @@ An override may diverge from the shared template on purpose.
 Existing overrides:
 - `positions/senior-php/profile.php`
 - `positions/senior-php/skills/backend.php`, `positions/senior-php/skills/frontend.php`
-- `positions/senior-python/skills/devops.php`, `positions/senior-python/skills/frontend.php`
+- `positions/senior-python/skills/frontend.php`
 
 ## Generation API
 
