@@ -7,5 +7,5 @@
     <span class="skill-tag">Code Review</span>
     <span class="skill-tag">Git</span>
     <span class="skill-tag">Agile</span>
-    <span class="skill-tag">SCRUM</span>
+    <span class="skill-tag">Scrum</span>
 </div>
