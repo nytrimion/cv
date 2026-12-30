@@ -75,9 +75,18 @@
 }
 
 .contact-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
     width: 20px;
     margin-right: 12px;
-    text-align: center;
+    color: #3498db;
+}
+
+.contact-icon svg {
+    width: 1.15em;
+    height: 1.15em;
 }
 
 .contact-link {
@@ -198,7 +207,7 @@
 
     .contact-item {
         margin-bottom: 3px !important;
-        font-size: 12px !important;
+        font-size: 13px !important;
     }
 
     .section-title {
