@@ -7,7 +7,7 @@
         <div class="job-period">06/2025 - 06/2026</div>
     </div>
     <div class="job-description">
-        Stack expansion and AI integration in backend projects. Public repositories including unit tests and quality tooling.
+        Public GitHub projects, tested and integrated in CI.
     </div>
     <ul class="achievements">
         <li><strong>Python Backend Test:</strong> FastAPI, raw SQL, Docker, GitHub Actions CI, documentation, ADRs, structured AI assistance (<a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>

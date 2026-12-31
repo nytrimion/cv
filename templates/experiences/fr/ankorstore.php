@@ -8,7 +8,7 @@
         <div class="job-period">04/2022 - 09/2024</div>
     </div>
     <div class="job-description">
-        Marketplace européenne mettant en relation plus de 30 000 marques et commerces de détail indépendants. Contribution à plusieurs équipes d'ingénieurs anglophones (50+).
+        Marketplace européenne mettant en relation plus de 30 000 marques et commerces de détail indépendants. Contribution à des équipes d'ingénieurs anglophones (50+).
     </div>
     <ul class="achievements">
         <li><strong>Squad Monetization :</strong> Microservice Go d'indexation publicitaire du catalogue produits. CA généré : 70+ k€ en 6 mois</li>

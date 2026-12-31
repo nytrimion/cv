@@ -8,7 +8,7 @@
         <div class="job-period">04/2022 - 09/2024</div>
     </div>
     <div class="job-description">
-        European marketplace connecting 30,000+ brands and independent retailers. Contribution to several English-speaking engineering teams (50+).
+        European marketplace connecting 30,000+ brands and independent retailers. Contribution to English-speaking engineering teams (50+).
     </div>
     <ul class="achievements">
         <li><strong>Monetization Squad:</strong> Go microservice for ad indexing in the product catalog. Revenue generated: €70k+ in 6 months</li>

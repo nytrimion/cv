@@ -2,7 +2,7 @@
     <div class="experience-header">
         <div>
             <h3 class="job-title">Lead Fullstack Developer</h3>
-            <div class="company">MYCHEZMOI - Agence immobilière</div>
+            <div class="company">MyChezMoi - Agence immobilière</div>
             <div class="job-location">Marseille - CDI</div>
         </div>
         <div class="job-period">04/2016 - 11/2018</div>

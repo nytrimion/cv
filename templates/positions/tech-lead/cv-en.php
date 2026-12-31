@@ -95,8 +95,6 @@
 
             <?php $this->render("experiences/{$lang}/kaliti") ?>
 
-            <?php $this->render("experiences/{$lang}/mychezmoi") ?>
-
             <?php $this->render("experiences/{$lang}/history") ?>
 
         </section>
