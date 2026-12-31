@@ -94,7 +94,6 @@ Any template (`profile`, `contact`, `skills/*`, `experiences/{lang}/*`) can ther
 An override may diverge from the shared template on purpose.
 
 Existing overrides:
-- `positions/senior-php/profile.php`
 - `positions/senior-php/skills/backend.php`, `positions/senior-php/skills/frontend.php`
 - `positions/senior-python/skills/frontend.php`
 

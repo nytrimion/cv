@@ -7,5 +7,5 @@
         </div>
     </div>
     <div class="title"><?= $title ?></div>
-    <div class="subtitle">Modern Stack Advocate</div>
+    <div class="subtitle">Pragmatic & Product-Minded</div>
 </div>

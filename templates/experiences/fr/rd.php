@@ -1,13 +1,12 @@
 <div class="experience-item">
     <div class="experience-header">
         <div>
-            <h3 class="job-title">Ingénieur R&D Indépendant</h3>
-            <div class="company">Veille technologique & montée en compétences</div>
+            <h3 class="job-title">Veille techno & R&D</h3>
         </div>
         <div class="job-period">06/2025 - 06/2026</div>
     </div>
     <div class="job-description">
-        Projets publics sur GitHub, testés et intégrés en CI.
+        Workflow de développement et montée en compétences assistés par IA : dépôts publics sur GitHub, testés en CI.
     </div>
     <ul class="achievements">
         <li><strong>Test Backend Python :</strong> FastAPI, SQL brut, Docker, CI GitHub Actions, Documentations, ADRs, assistance IA structurée (<a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>

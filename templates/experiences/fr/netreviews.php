@@ -11,7 +11,7 @@
         Refonte d'une plateforme monolithique en architecture microservices.
     </div>
     <ul class="achievements">
-        <li><strong>Mentorat :</strong> Équipe internationale anglophone de 8+ ingénieurs</li>
+        <li><strong>Encadrement :</strong> Équipe internationale anglophone de 8+ ingénieurs</li>
         <li><strong>Architecture :</strong> SSO Zendesk, refonte des attestations et liste des avis</li>
         <li><strong>Performance :</strong> Temps de réponse API divisés par 2</li>
         <li><strong>Recrutement :</strong> Évaluation des profils techniques senior</li>
