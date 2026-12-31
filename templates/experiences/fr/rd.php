@@ -7,7 +7,7 @@
         <div class="job-period">06/2025 - 06/2026</div>
     </div>
     <div class="job-description">
-        Extension de stack et intégration IA dans des projets backend. Repositories publics incluant tests unitaires et outillage qualité.
+        Projets publics sur GitHub, testés et intégrés en CI.
     </div>
     <ul class="achievements">
         <li><strong>Test Backend Python :</strong> FastAPI, SQL brut, Docker, CI GitHub Actions, Documentations, ADRs, assistance IA structurée (<a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>
