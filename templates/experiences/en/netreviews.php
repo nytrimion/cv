@@ -11,7 +11,7 @@
         Refactoring of a monolithic platform into a microservices architecture.
     </div>
     <ul class="achievements">
-        <li><strong>Mentoring:</strong> International English-speaking team of 8+ engineers</li>
+        <li><strong>Leadership:</strong> International English-speaking team of 8+ engineers</li>
         <li><strong>Architecture:</strong> Zendesk SSO, certificates and reviews listing refactoring</li>
         <li><strong>Performance:</strong> API response times halved</li>
         <li><strong>Recruitment:</strong> Evaluation of senior technical profiles</li>

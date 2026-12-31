@@ -14,7 +14,7 @@
         <li><strong>Encadrement technique :</strong> Équipe internationale de 9 membres</li>
         <li><strong>Architecture & DevOps :</strong> SSO et API REST, administration AWS</li>
         <li><strong>Optimisations :</strong> Temps de réponse divisés par 3 (cache, SQL)</li>
-        <li><strong>Leadership :</strong> Intégration de données, support client et recrutement</li>
+        <li><strong>Responsable :</strong> Intégration de données, support client et recrutement</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">PHP 7.3</span>

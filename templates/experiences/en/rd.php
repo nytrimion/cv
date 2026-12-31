@@ -1,13 +1,12 @@
 <div class="experience-item">
     <div class="experience-header">
         <div>
-            <h3 class="job-title">Independent R&D Engineer</h3>
-            <div class="company">Technology watch & Skill development</div>
+            <h3 class="job-title">Tech Watch & R&D</h3>
         </div>
         <div class="job-period">06/2025 - 06/2026</div>
     </div>
     <div class="job-description">
-        Public GitHub projects, tested and integrated in CI.
+        AI-assisted development workflow and upskilling: public GitHub repositories, tested in CI.
     </div>
     <ul class="achievements">
         <li><strong>Python Backend Test:</strong> FastAPI, raw SQL, Docker, GitHub Actions CI, documentation, ADRs, structured AI assistance (<a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>
