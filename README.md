@@ -39,11 +39,13 @@ Open `http://localhost:8000`, pick a position, a language and a job title, submi
 │       └── Template.php
 └── templates/                 All CV content, rendered as PHP templates
     ├── pages/                 Templates rendered directly by the controller
-    │   ├── cv.php             CV layout: <head>, toolbar, then the position entry template
+    │   ├── cv.php             CV layout: <head>, toolbar, shared sidebar, then the position main content
     │   └── form.php
-    ├── partials/              Components rendered by pages and entry templates
+    ├── partials/              Components rendered by pages and main templates
     │   ├── contact.php
+    │   ├── education-{lang}.php
     │   ├── profile.php
+    │   ├── skills.php
     │   └── toolbar.php        Web-only toolbar (print), hidden when printing
     ├── experiences/           One file per job experience, translated per language
     │   ├── en/
@@ -51,7 +53,7 @@ Open `http://localhost:8000`, pick a position, a language and a job title, submi
     ├── icons/                 Inline SVG icons (Lucide, Simple Icons), colored with currentColor
     ├── skills/                Skill tag lists shared by all positions
     └── positions/
-        └── {position}/        Entry templates (cv-{lang}.php, CV body only) and position-specific overrides
+        └── {position}/        Main templates (main-{lang}.php: pitch and experiences) and position-specific overrides
 ```
 
 ## Mini framework
@@ -74,7 +76,8 @@ Request lifecycle: `public/index.php` → `Core\Application` → `Core\Controlle
   1. reads the submitted fields (see [Generation API](#generation-api))
   2. adds `templates/positions/{position}` as the first template root
   3. renders the `pages/cv` layout with the `$lang`, `$title` and `$contact` placeholders,
-     which renders `partials/toolbar` then the `cv-{lang}` entry template
+     which renders `partials/toolbar`, the sidebar partials (`profile`, `contact`, `skills`, `education-{lang}`),
+     then the `main-{lang}` template of the position
 - **`Template`** resolves a template name against its roots, in order, and requires the first matching file.
   Templates render nested templates with `$this->render('name')`, and placeholders propagate to nested templates.
 
@@ -84,11 +87,12 @@ Request lifecycle: `public/index.php` → `Core\Application` → `Core\Controlle
 |---|---|---|
 | Translated config entries | `config/contact.php` | An entry is an array keyed by language code (`'fr' => …, 'en' => …`). Every language must be filled in. |
 | Per-language templates | `templates/experiences/{lang}/*.php` | Same file name in each language folder, same structure. |
-| Per-language entry templates | `templates/positions/*/cv-{lang}.php` | One entry template per language and position, same structure. |
-| Translated labels | `templates/partials/toolbar.php` | A label array keyed by language code, every language must be filled in. |
+| Per-language main templates | `templates/positions/*/main-{lang}.php` | One main template per language and position, same structure. |
+| Per-language partials | `templates/partials/education-{lang}.php` and their overrides | One file per language, same structure. |
+| Translated labels | `templates/partials/skills.php`, `templates/partials/toolbar.php` | A label array keyed by language code, every language must be filled in. |
 | Shared content | `templates/partials/profile.php`, `templates/partials/contact.php`, `templates/skills/*.php`, `config/{languages,positions,titles}.php` | Not translated. Text is kept in English (tags, labels). |
 
-Entry templates render experiences with `$this->render("experiences/{$lang}/name")`, so a language-specific experience is picked automatically.
+Main templates render experiences with `$this->render("experiences/{$lang}/name")`, so a language-specific experience is picked automatically.
 
 ## Override mechanism
 
@@ -102,6 +106,7 @@ An override may diverge from the shared template on purpose.
 Existing overrides:
 - `positions/senior-php/skills/backend.php`, `positions/senior-php/skills/frontend.php`
 - `positions/senior-python/skills/frontend.php`
+- `positions/tech-lead/partials/education-{lang}.php`
 
 ## Generation API
 

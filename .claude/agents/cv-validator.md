@@ -12,7 +12,7 @@ You review the CV and give a candid, external opinion. Your review complements t
 
 Read `README.md` for the project architecture, the translation and override mechanisms, and the generation API.
 - If `.claude/cv-decisions.local.md` exists, read it first: it lists deliberate choices that must not be flagged as issues.
-- Read the templates in scope: entry templates `templates/positions/{position}/cv-{lang}.php` and the templates they render.
+- Read the templates in scope: the layout `templates/pages/cv.php`, the main templates `templates/positions/{position}/main-{lang}.php`, and the templates they render.
 - If the server is running (`bin/server.sh`, `http://localhost:8000`), also render the complete CV through the generation API, to assess it as a recruiter would read it.
 
 Never read `docs/`. Never assess the visual layout (fonts, spacing, page count): the candidate checks it himself.

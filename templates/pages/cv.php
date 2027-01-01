@@ -1,6 +1,6 @@
 <?php
 /**
- * Page layout: toolbar, then the entry template of the selected position and language.
+ * CV layout: toolbar, shared sidebar, then the main content of the selected position and language.
  *
  * @var string $lang
  * @var string $title
@@ -17,6 +17,20 @@
 <body>
 <?php $this->render('partials/toolbar') ?>
 
-<?php $this->render("cv-{$lang}") ?>
+<div class="cv-container">
+    <div class="sidebar" id="profile">
+        <?php $this->render('partials/profile') ?>
+
+        <?php $this->render('partials/contact') ?>
+
+        <?php $this->render('partials/skills') ?>
+
+        <?php $this->render("partials/education-{$lang}") ?>
+    </div>
+
+    <div class="main-content" id="experiences">
+        <?php $this->render("main-{$lang}") ?>
+    </div>
+</div>
 </body>
 </html>
