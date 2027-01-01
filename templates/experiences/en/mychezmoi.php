@@ -8,7 +8,7 @@
         <div class="job-period">04/2016 - 11/2018</div>
     </div>
     <div class="job-description">
-        Complete information system overhaul separating the public website from the real estate back office with built-in CRM: <a href="https://mychezmoi.com" target="_blank" style="color: #3498db; text-decoration: none;">mychezmoi.com</a>
+        Complete information system overhaul separating the public website from the real estate back office with built-in CRM: <a href="https://mychezmoi.com" target="_blank" class="experience-link">mychezmoi.com</a>
     </div>
     <ul class="achievements">
         <li><strong>Leadership:</strong> PO collaboration, leading 2 developers</li>

@@ -61,6 +61,11 @@
     margin-bottom: 15px;
 }
 
+.experience-link {
+    color: #3498db;
+    text-decoration: none;
+}
+
 .experience-header {
     display: grid;
     grid-template-columns: 1fr auto;
