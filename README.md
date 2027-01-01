@@ -26,7 +26,7 @@ Open `http://localhost:8000`, pick a position, a language and a job title, submi
 │   ├── positions.php          Available positions
 │   └── titles.php             Job titles offered by the form
 ├── public/                    Web root
-│   ├── assets/                CSS and photo
+│   ├── assets/                CSS, toolbar script and photo
 │   └── index.php              Front controller
 ├── src/
 │   ├── Autoloader.php
@@ -46,7 +46,7 @@ Open `http://localhost:8000`, pick a position, a language and a job title, submi
     │   ├── education-{lang}.php
     │   ├── profile.php
     │   ├── skills.php
-    │   └── toolbar.php        Web-only toolbar (print), hidden when printing
+    │   └── toolbar.php        Web-only toolbar, hidden when printing: print button, section tabs on mobile
     ├── experiences/           One file per job experience, translated per language
     │   ├── en/
     │   └── fr/
@@ -107,6 +107,15 @@ Existing overrides:
 - `positions/senior-php/skills/backend.php`, `positions/senior-php/skills/frontend.php`
 - `positions/senior-python/skills/frontend.php`
 - `positions/tech-lead/partials/education-{lang}.php`
+
+## Screen and print rendering
+
+- **Print**: `@media print` rules lay the CV out on 2 A4 pages and hide the toolbar.
+- **Small screens**: mobile rules use `@media screen and (max-width: 768px)`.
+  The `screen` keyword is required, since the printable width of an A4 page is below 768px.
+- **Section tabs**: on small screens, the toolbar sticks to the top and shows links to the `#profile`, `#skills` and `#experiences` anchors.
+  `pages/cv.php` and `partials/skills.php` carry these ids.
+  `public/assets/toolbar.js` highlights the tab of the section being read; without it, the tabs remain plain links.
 
 ## Generation API
 

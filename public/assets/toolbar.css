@@ -1,15 +1,24 @@
+html {
+    scroll-behavior: smooth;
+}
+
 .toolbar {
     max-width: 1200px;
     margin: 0 auto 20px;
     display: flex;
-    justify-content: flex-end;
+    align-items: center;
     gap: 12px;
+}
+
+.toolbar-tabs {
+    display: none;
 }
 
 .toolbar-button {
     display: inline-flex;
     align-items: center;
     gap: 8px;
+    margin-left: auto;
     padding: 8px 16px;
     font: inherit;
     font-size: 0.95em;
@@ -38,6 +47,52 @@
 .toolbar-icon svg {
     width: 100%;
     height: 100%;
+}
+
+@media screen and (max-width: 768px) {
+    .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        margin: 0;
+        padding: 6px 12px;
+        background: linear-gradient(145deg, #2c3e50, #34495e);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .toolbar-tabs {
+        display: flex;
+        gap: 4px;
+    }
+
+    .toolbar-tab {
+        padding: 8px 10px;
+        font-size: 15px;
+        color: #bdc3c7;
+        text-decoration: none;
+        border-bottom: 2px solid transparent;
+    }
+
+    .toolbar-tab.is-active {
+        color: white;
+        border-bottom-color: #3498db;
+    }
+
+    .toolbar-button {
+        padding: 8px;
+        background: none;
+        box-shadow: none;
+    }
+
+    .toolbar-label {
+        display: none;
+    }
+
+    #profile,
+    #skills,
+    #experiences {
+        scroll-margin-top: 56px;
+    }
 }
 
 @media print {
