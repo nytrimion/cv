@@ -28,9 +28,14 @@ body {
     grid-template-columns: 350px 1fr;
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
+    body {
+        padding: 0;
+    }
+
     .cv-container {
         grid-template-columns: 1fr;
+        border-radius: 0;
     }
 }
 

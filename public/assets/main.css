@@ -115,9 +115,28 @@
     font-weight: 500;
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
     .main-content {
-        padding: 20px;
+        padding: 10px 5px;
+    }
+
+    .summary-item,
+    .experience-item {
+        margin-bottom: 10px;
+        padding: 10px;
+    }
+
+    .experience-header {
+        grid-template-columns: 1fr;
+    }
+
+    /* Plain text instead of a badge, to read as the last header line */
+    .job-period {
+        padding: 0;
+        background: none;
+        color: #3498db;
+        font-size: 14px;
+        text-align: left;
     }
 }
 
