@@ -14,8 +14,9 @@ Read `README.md` first: it describes the translation and override mechanisms thi
 | Translated config entries (`config/contact.php`) | Every language key is present and the values are equivalent |
 | Per-language experiences (`templates/experiences/{lang}/*.php`, and `templates/positions/*/experiences/{lang}/*.php` if any) | Each file has a counterpart in every language, with the same structure |
 | Per-language entry templates (`templates/positions/*/cv-{lang}.php`) | Same sections, same rendered templates in the same order, equivalent pitch and headings |
-| Shared content (`profile`, `contact`, `skills/*`, `config/{languages,positions,titles}.php`) | Nothing to translate: check the text stays in English and language-neutral |
-| Position overrides (`templates/positions/*/{profile,skills/*}.php`) | Differences with the shared template they override |
+| Translated labels (`templates/partials/toolbar.php`) | Every language key is present and the labels are equivalent |
+| Shared content (`partials/profile`, `partials/contact`, `skills/*`, `config/{languages,positions,titles}.php`) | Nothing to translate: check the text stays in English and language-neutral |
+| Position overrides (`templates/positions/*/{partials/*,skills/*}.php`) | Differences with the shared template they override |
 
 Out of scope: `docs/` (temporary documents, never synchronized).
 
