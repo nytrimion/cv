@@ -9,9 +9,9 @@
         Workflow de développement et montée en compétences assistés par IA : dépôts publics sur GitHub, testés en CI.
     </div>
     <ul class="achievements">
-        <li><strong>Test Backend Python :</strong> FastAPI, SQL brut, Docker, CI GitHub Actions, Documentations, ADRs, assistance IA structurée (<a href="https://github.com/nytrimion/user-registration" target="_blank" style="color: #3498db; text-decoration: none;">user-registration</a>)</li>
-        <li><strong>Autoformations Python / React :</strong> Cours structurés, versions récentes, exercices et tests, tuteur IA (<a href="https://github.com/nytrimion/python-training" target="_blank" style="color: #3498db; text-decoration: none;">python-training</a>, <a href="https://github.com/nytrimion/react-training" target="_blank" style="color: #3498db; text-decoration: none;">react-training</a>)</li>
-        <li><strong>POC interprétation vocale mobile :</strong> React Native/Expo, benchmark de LLMs, Docker avec validation qualité en CI (<a href="https://github.com/nytrimion/device-steward" target="_blank" style="color: #3498db; text-decoration: none;">device-steward</a>)</li>
+        <li><strong>Test Backend Python :</strong> FastAPI, SQL brut, Docker, CI GitHub Actions, Documentations, ADRs, assistance IA structurée (<a href="https://github.com/nytrimion/user-registration" target="_blank" class="experience-link">user-registration</a>)</li>
+        <li><strong>Autoformations Python / React :</strong> Cours structurés, versions récentes, exercices et tests, tuteur IA (<a href="https://github.com/nytrimion/python-training" target="_blank" class="experience-link">python-training</a>, <a href="https://github.com/nytrimion/react-training" target="_blank" class="experience-link">react-training</a>)</li>
+        <li><strong>POC interprétation vocale mobile :</strong> React Native/Expo, benchmark de LLMs, Docker avec validation qualité en CI (<a href="https://github.com/nytrimion/device-steward" target="_blank" class="experience-link">device-steward</a>)</li>
     </ul>
     <div class="tech-stack">
         <span class="tech-tag">Python</span>

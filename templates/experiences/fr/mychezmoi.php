@@ -8,7 +8,7 @@
         <div class="job-period">04/2016 - 11/2018</div>
     </div>
     <div class="job-description">
-        Refonte complète du système d'information, séparant le site public du back-office immobilier muni d'un CRM : <a href="https://mychezmoi.com" target="_blank" style="color: #3498db; text-decoration: none;">mychezmoi.com</a>
+        Refonte complète du système d'information, séparant le site public du back-office immobilier muni d'un CRM : <a href="https://mychezmoi.com" target="_blank" class="experience-link">mychezmoi.com</a>
     </div>
     <ul class="achievements">
         <li><strong>Leadership :</strong> Collaboration PO et encadrement de 2 développeurs</li>
