@@ -12,10 +12,10 @@
         Interlocuteur technique : chef de projet, Product Owner, Scrum Master, exploitation, architectes et autres DSI.
     </div>
     <ul class="achievements">
-        <li><strong>Sécurité :</strong> Veille continue, analyse d'impact et mise à niveau sans incident du socle obsolète, surface d'attaque réduite de 11 plugins sur 38, service rétabli en 24 h lors d'une faille mondiale</li>
+        <li><strong>Sécurité :</strong> Service rétabli en 24 h lors d'une faille mondiale, veille continue, analyse d'impact et mise à niveau sans incident du socle obsolète, surface d'attaque réduite de 11 plugins sur 38</li>
         <li><strong>Conception :</strong> Découplage des composants, code superflu supprimé, usage mémoire plafonné à 14 Mo sans ajout de ressources</li>
         <li><strong>Delivery :</strong> Maîtrise des releases mensuelles trunk-based : priorisation avec le PO, rituels relancés, MR réduites, recette croisée, hotfix isolés</li>
-        <li><strong>Mentorat :</strong> Tests unitaires front et back, équipe responsabilisée du besoin à la production, revues pédagogiques du code et des documentations, bon usage de l'IA</li>
+        <li><strong>Mentorat :</strong> Tests unitaires front et back, revues pédagogiques du code et des documentations, bon usage de l'IA</li>
         <li><strong>Rentabilité :</strong> Cache CI assaini : durée réduite de 50 %, stockage GitLab divisé par 4, études d'hébergement et de sites statiques à moindre coût</li>
     </ul>
     <div class="tech-stack">

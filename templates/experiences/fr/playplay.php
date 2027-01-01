@@ -12,7 +12,7 @@
     </div>
     <ul class="achievements">
         <li><strong>API d'édition vidéo :</strong> Conception, monitoring et optimisations : refactoring, performance, scaling</li>
-        <li><strong>Pilotage qualité :</strong> Conformité et ROI des livrables backend</li>
+        <li><strong>Revues d'architecture :</strong> ADR respectés, conceptions simplifiées</li>
         <li><strong>Encadrement d'équipe :</strong> Priorisation, planification et mentorat</li>
         <li><strong>Expérience développeur :</strong> Durée de CI divisée par 2 (4 → 2 min)</li>
     </ul>
