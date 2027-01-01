@@ -1,5 +1,6 @@
 @import url('sidebar.css');
 @import url('main.css');
+@import url('toolbar.css');
 
 * {
     margin: 0;

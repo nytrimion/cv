@@ -38,16 +38,20 @@ Open `http://localhost:8000`, pick a position, a language and a job title, submi
 │       ├── Selection.php
 │       └── Template.php
 └── templates/                 All CV content, rendered as PHP templates
-    ├── contact.php
-    ├── form.php
-    ├── profile.php
+    ├── pages/                 Templates rendered directly by the controller
+    │   ├── cv.php             CV layout: <head>, toolbar, then the position entry template
+    │   └── form.php
+    ├── partials/              Components rendered by pages and entry templates
+    │   ├── contact.php
+    │   ├── profile.php
+    │   └── toolbar.php        Web-only toolbar (print), hidden when printing
     ├── experiences/           One file per job experience, translated per language
     │   ├── en/
     │   └── fr/
     ├── icons/                 Inline SVG icons (Lucide, Simple Icons), colored with currentColor
     ├── skills/                Skill tag lists shared by all positions
     └── positions/
-        └── {position}/        Entry templates (cv-{lang}.php) and position-specific overrides
+        └── {position}/        Entry templates (cv-{lang}.php, CV body only) and position-specific overrides
 ```
 
 ## Mini framework
@@ -66,10 +70,11 @@ Request lifecycle: `public/index.php` → `Core\Application` → `Core\Controlle
   Assigning an unknown key is ignored, so the previous selection (or default) is kept.
 - **`Contact`** exposes `config/contact.php` entries.
   A translated entry returns the value of the selected language, a plain entry is returned as is.
-- **`Controller`** renders `form` on GET. On POST :
+- **`Controller`** renders `pages/form` on GET. On POST :
   1. reads the submitted fields (see [Generation API](#generation-api))
   2. adds `templates/positions/{position}` as the first template root
-  3. renders `cv-{lang}` template with the `$lang`, `$title` and `$contact` placeholders
+  3. renders the `pages/cv` layout with the `$lang`, `$title` and `$contact` placeholders,
+     which renders `partials/toolbar` then the `cv-{lang}` entry template
 - **`Template`** resolves a template name against its roots, in order, and requires the first matching file.
   Templates render nested templates with `$this->render('name')`, and placeholders propagate to nested templates.
 
@@ -80,7 +85,8 @@ Request lifecycle: `public/index.php` → `Core\Application` → `Core\Controlle
 | Translated config entries | `config/contact.php` | An entry is an array keyed by language code (`'fr' => …, 'en' => …`). Every language must be filled in. |
 | Per-language templates | `templates/experiences/{lang}/*.php` | Same file name in each language folder, same structure. |
 | Per-language entry templates | `templates/positions/*/cv-{lang}.php` | One entry template per language and position, same structure. |
-| Shared content | `templates/profile.php`, `templates/contact.php`, `templates/skills/*.php`, `config/{languages,positions,titles}.php` | Not translated. Text is kept in English (tags, labels). |
+| Translated labels | `templates/partials/toolbar.php` | A label array keyed by language code, every language must be filled in. |
+| Shared content | `templates/partials/profile.php`, `templates/partials/contact.php`, `templates/skills/*.php`, `config/{languages,positions,titles}.php` | Not translated. Text is kept in English (tags, labels). |
 
 Entry templates render experiences with `$this->render("experiences/{$lang}/name")`, so a language-specific experience is picked automatically.
 
@@ -90,7 +96,7 @@ The template roots are, in order:
 1. `templates/positions/{position}/`
 2. `templates/`
 
-Any template (`profile`, `contact`, `skills/*`, `experiences/{lang}/*`) can therefore be overridden for one position by creating the same relative path under its folder.
+Any template (`partials/*`, `skills/*`, `experiences/{lang}/*`) can therefore be overridden for one position by creating the same relative path under its folder.
 An override may diverge from the shared template on purpose.
 
 Existing overrides:

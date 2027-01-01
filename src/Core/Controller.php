@@ -17,7 +17,7 @@ final readonly class Controller
     public function handle(): void
     {
         if (!$this->isSubmitted()) {
-            $this->template->render('form', [
+            $this->template->render('pages/form', [
                 'languages' => $this->languages,
                 'positions' => $this->positions,
                 'titles' => $this->config->titles,
@@ -31,7 +31,7 @@ final readonly class Controller
 
         $this->template
             ->includePath("{$this->template->path}/positions/{$this->positions->selected}", true)
-            ->render("cv-{$this->languages->selected}", [
+            ->render('pages/cv', [
                 'lang' => $this->languages->selected,
                 'title' => $this->resolveTitle(),
                 'contact' => $this->contact,

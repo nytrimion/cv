@@ -1,17 +1,8 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>David OURY - <?= $title ?></title>
-    <link rel="stylesheet" href="/assets/styles.css">
-</head>
-<body>
 <div class="cv-container">
     <div class="sidebar">
-        <?php $this->render('profile') ?>
+        <?php $this->render('partials/profile') ?>
 
-        <?php $this->render('contact') ?>
+        <?php $this->render('partials/contact') ?>
 
         <div class="skills-section">
             <h3 class="section-title">Compétences Techniques</h3>
@@ -104,5 +95,3 @@
         </section>
     </div>
 </div>
-</body>
-</html>
