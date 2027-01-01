@@ -12,10 +12,10 @@
         Technical contact: project manager, Product Owner, Scrum Master, operations, architects and other IT departments.
     </div>
     <ul class="achievements">
-        <li><strong>Security:</strong> Continuous watch, impact analysis and incident-free upgrade of the outdated platform, attack surface reduced by 11 of 38 plugins, service restored in 24 hours during a global vulnerability</li>
+        <li><strong>Security:</strong> Service restored in 24 hours during a global vulnerability, continuous watch, impact analysis and incident-free upgrade of the outdated platform, attack surface reduced by 11 of 38 plugins</li>
         <li><strong>Design:</strong> Decoupled components, unnecessary code removed, memory usage capped at 14 MB without extra resources</li>
         <li><strong>Delivery:</strong> Controlled monthly trunk-based releases: PO prioritization, revived rituals, smaller MRs, cross-testing, isolated hotfixes</li>
-        <li><strong>Mentoring:</strong> Front and back unit testing, team ownership from requirements to production, teaching-oriented code and documentation reviews, good use of AI</li>
+        <li><strong>Mentoring:</strong> Front and back unit testing, teaching-oriented code and documentation reviews, good use of AI</li>
         <li><strong>Cost Efficiency:</strong> CI cache cleaned up: duration cut by 50%, GitLab storage cut fourfold, studies on lower-cost hosting and static sites</li>
     </ul>
     <div class="tech-stack">

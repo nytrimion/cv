@@ -78,7 +78,7 @@
                         et intégrer une méthodologie IA qui améliore qualité et productivité.
                     </p>
                     <p>
-                        Ce qui me motive : l'impact concret sur le produit et progresser.
+                        Ma motivation : l'impact concret sur le produit et la progression continue.
                     </p>
                 </div>
             </div>
